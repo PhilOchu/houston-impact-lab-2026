@@ -1,0 +1,12 @@
+.env*
+private/
+transcripts/
+*.csv
+*.xlsx
+*.vtt
+*.srt
+*.mp3
+*.wav
+*.mp4
+__pycache__/
+node_modules/
